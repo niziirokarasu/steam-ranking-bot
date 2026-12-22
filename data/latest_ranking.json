@@ -6,7 +6,7 @@
     "app_id": "3393110",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 2,
@@ -15,7 +15,7 @@
     "app_id": "2694490",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 3,
@@ -24,7 +24,7 @@
     "app_id": "1665460",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 4,
@@ -33,7 +33,7 @@
     "app_id": "2916700",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 5,
@@ -42,7 +42,7 @@
     "app_id": "1172470",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 6,
@@ -51,7 +51,7 @@
     "app_id": "4150720",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 7,
@@ -60,7 +60,7 @@
     "app_id": "1245620",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 8,
@@ -69,7 +69,7 @@
     "app_id": "2288340",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 9,
@@ -78,25 +78,25 @@
     "app_id": "1364780",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 10,
-    "title": "Team Fortress 2",
-    "url": "https://store.steampowered.com/app/440/",
-    "app_id": "440",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 11,
     "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
     "url": "https://store.steampowered.com/app/3681610/",
     "app_id": "3681610",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 11,
+    "title": "ELDEN RING NIGHTREIGN",
+    "url": "https://store.steampowered.com/app/2622380/",
+    "app_id": "2622380",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 12,
@@ -105,7 +105,7 @@
     "app_id": "438100",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 13,
@@ -114,25 +114,25 @@
     "app_id": "2357570",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 14,
-    "title": "ELDEN RING NIGHTREIGN",
-    "url": "https://store.steampowered.com/app/2622380/",
-    "app_id": "2622380",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 15,
     "title": "Escape from Tarkov",
     "url": "https://store.steampowered.com/app/3932890/",
     "app_id": "3932890",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 15,
+    "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+    "url": "https://store.steampowered.com/app/1888160/",
+    "app_id": "1888160",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 16,
@@ -141,16 +141,16 @@
     "app_id": "2426960",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 17,
-    "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
-    "url": "https://store.steampowered.com/app/1888160/",
-    "app_id": "1888160",
+    "title": "DEAD OR ALIVE Xtreme Venus Vacation",
+    "url": "https://store.steampowered.com/app/1361350/",
+    "app_id": "1361350",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 18,
@@ -159,133 +159,133 @@
     "app_id": "2246340",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 19,
+    "title": "Wuthering Waves",
+    "url": "https://store.steampowered.com/app/3513350/",
+    "app_id": "3513350",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 20,
     "title": "OUTLIER",
     "url": "https://store.steampowered.com/app/5207980/",
     "app_id": "5207980",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 20,
-    "title": "DEAD OR ALIVE Xtreme Venus Vacation",
-    "url": "https://store.steampowered.com/app/1361350/",
-    "app_id": "1361350",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 21,
-    "title": "Yu-Gi-Oh! Master Duel",
-    "url": "https://store.steampowered.com/app/1449850/",
-    "app_id": "1449850",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 22,
-    "title": "DJMAX RESPECT V",
-    "url": "https://store.steampowered.com/app/960170/",
-    "app_id": "960170",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 23,
     "title": "EA SPORTS FC™ 27",
     "url": "https://store.steampowered.com/app/4080220/",
     "app_id": "4080220",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
-    "rank": 24,
+    "rank": 22,
     "title": "Slay the Spire 2",
     "url": "https://store.steampowered.com/app/2868840/",
     "app_id": "2868840",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
-    "rank": 25,
-    "title": "星の翼",
-    "url": "https://store.steampowered.com/app/2764370/",
-    "app_id": "2764370",
+    "rank": 23,
+    "title": "Yu-Gi-Oh! Master Duel",
+    "url": "https://store.steampowered.com/app/1449850/",
+    "app_id": "1449850",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
-    "rank": 26,
-    "title": "Counter-Strike 2",
-    "url": "https://store.steampowered.com/app/730/",
-    "app_id": "730",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 27,
-    "title": "ファイナルファンタジー レゾナンス",
-    "url": "https://store.steampowered.com/app/3259780/",
-    "app_id": "3259780",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 28,
+    "rank": 24,
     "title": "ARK: Survival Ascended",
     "url": "https://store.steampowered.com/app/2399830/",
     "app_id": "2399830",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 25,
+    "title": "DJMAX RESPECT V",
+    "url": "https://store.steampowered.com/app/960170/",
+    "app_id": "960170",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 26,
+    "title": "ファイナルファンタジー レゾナンス",
+    "url": "https://store.steampowered.com/app/3259780/",
+    "app_id": "3259780",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 27,
+    "title": "Counter-Strike 2",
+    "url": "https://store.steampowered.com/app/730/",
+    "app_id": "730",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 28,
+    "title": "Team Fortress 2",
+    "url": "https://store.steampowered.com/app/440/",
+    "app_id": "440",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 29,
+    "title": "星の翼",
+    "url": "https://store.steampowered.com/app/2764370/",
+    "app_id": "2764370",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 30,
     "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
     "url": "https://store.steampowered.com/app/814380/",
     "app_id": "814380",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
-    "rank": 30,
+    "rank": 31,
     "title": "魔法少女ノ魔女裁判",
     "url": "https://store.steampowered.com/app/3101040/",
     "app_id": "3101040",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
-    "rank": 31,
+    "rank": 32,
     "title": "サイバーパンク2077",
     "url": "https://store.steampowered.com/app/1091500/",
     "app_id": "1091500",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 32,
-    "title": "FINAL FANTASY VII REBIRTH",
-    "url": "https://store.steampowered.com/app/2909400/",
-    "app_id": "2909400",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 33,
@@ -294,70 +294,70 @@
     "app_id": "3681010",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 34,
-    "title": "ゼンレスゾーンゼロ",
-    "url": "https://store.steampowered.com/app/4162040/",
-    "app_id": "4162040",
+    "title": "FINAL FANTASY VII REBIRTH",
+    "url": "https://store.steampowered.com/app/2909400/",
+    "app_id": "2909400",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 35,
-    "title": "ドラゴンソード:アウェイクニング",
-    "url": "https://store.steampowered.com/app/4570720/",
-    "app_id": "4570720",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 36,
-    "title": "Forza Horizon 6",
-    "url": "https://store.steampowered.com/app/2483190/",
-    "app_id": "2483190",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 37,
-    "title": "Warframe",
-    "url": "https://store.steampowered.com/app/230410/",
-    "app_id": "230410",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 38,
     "title": "Call of Duty®: Modern Warfare® 4",
     "url": "https://store.steampowered.com/app/4435490/",
     "app_id": "4435490",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 36,
+    "title": "ドラゴンソード:アウェイクニング",
+    "url": "https://store.steampowered.com/app/4570720/",
+    "app_id": "4570720",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 37,
+    "title": "GRANBLUE FANTASY: Relink",
+    "url": "https://store.steampowered.com/app/881020/",
+    "app_id": "881020",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 38,
+    "title": "Winning Post 10 2026",
+    "url": "https://store.steampowered.com/app/3839710/",
+    "app_id": "3839710",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 39,
-    "title": "デッドバイデイライト",
-    "url": "https://store.steampowered.com/app/381210/",
-    "app_id": "381210",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 40,
     "title": "グランド・セフト・オートV エンハンスト",
     "url": "https://store.steampowered.com/app/3240220/",
     "app_id": "3240220",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 40,
+    "title": "ノー レスト フォー ザ ウィケッド",
+    "url": "https://store.steampowered.com/app/1371980/",
+    "app_id": "1371980",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 41,
@@ -366,7 +366,7 @@
     "app_id": "361420",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 42,
@@ -375,78 +375,78 @@
     "app_id": "4225980",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 43,
-    "title": "GRANBLUE FANTASY: Relink",
-    "url": "https://store.steampowered.com/app/881020/",
-    "app_id": "881020",
+    "title": "デッドバイデイライト",
+    "url": "https://store.steampowered.com/app/381210/",
+    "app_id": "381210",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
   },
   {
     "rank": 44,
-    "title": "ノー レスト フォー ザ ウィケッド",
-    "url": "https://store.steampowered.com/app/1371980/",
-    "app_id": "1371980",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 45,
-    "title": "777勇者 〜時に抗う者〜",
-    "url": "https://store.steampowered.com/app/5457010/",
-    "app_id": "5457010",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 46,
-    "title": "Winning Post 10 2026",
-    "url": "https://store.steampowered.com/app/3839710/",
-    "app_id": "3839710",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 47,
-    "title": "NTE: Neverness to Everness",
-    "url": "https://store.steampowered.com/app/4508340/",
-    "app_id": "4508340",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 48,
-    "title": "ペルソナ３ リロード",
-    "url": "https://store.steampowered.com/app/2161700/",
-    "app_id": "2161700",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 49,
-    "title": "FINAL FANTASY VII REMAKE INTERGRADE",
-    "url": "https://store.steampowered.com/app/1462040/",
-    "app_id": "1462040",
-    "price": "",
-    "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
-  },
-  {
-    "rank": 50,
     "title": "魔法使いの夜",
     "url": "https://store.steampowered.com/app/2052410/",
     "app_id": "2052410",
     "price": "",
     "is_free": false,
-    "timestamp": "2026-12-21T21:28:31.075281"
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 45,
+    "title": "ゼンレスゾーンゼロ",
+    "url": "https://store.steampowered.com/app/4162040/",
+    "app_id": "4162040",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 46,
+    "title": "Forza Horizon 6",
+    "url": "https://store.steampowered.com/app/2483190/",
+    "app_id": "2483190",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 47,
+    "title": "レイトン教授と蒸気の新世界",
+    "url": "https://store.steampowered.com/app/3384600/",
+    "app_id": "3384600",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 48,
+    "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+    "url": "https://store.steampowered.com/app/1462040/",
+    "app_id": "1462040",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 49,
+    "title": "PRAGMATA",
+    "url": "https://store.steampowered.com/app/3357650/",
+    "app_id": "3357650",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
+  },
+  {
+    "rank": 50,
+    "title": "ペルソナ３ リロード",
+    "url": "https://store.steampowered.com/app/2161700/",
+    "app_id": "2161700",
+    "price": "",
+    "is_free": false,
+    "timestamp": "2026-12-22T03:03:04.355074"
   }
 ]
